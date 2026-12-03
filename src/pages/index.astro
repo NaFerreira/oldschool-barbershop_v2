@@ -1,32 +1,22 @@
 ---
-import About from '../components/About.astro';
-import BeerFestival from '../components/BeerFestival.astro';
-import Contact from '../components/Contact.astro';
-import Drinks from '../components/Drinks.astro';
-import Experience from '../components/Experience.astro';
+import Closing from '../components/Closing.astro';
 import Footer from '../components/Footer.astro';
-import Gallery from '../components/Gallery.astro';
 import Header from '../components/Header.astro';
 import Hero from '../components/Hero.astro';
-import ImageLightbox from '../components/ImageLightbox.astro';
-import Outdoor from '../components/Outdoor.astro';
-import Pool from '../components/Pool.astro';
+import House from '../components/House.astro';
+import Services from '../components/Services.astro';
+import Visit from '../components/Visit.astro';
 import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout>
   <Header />
-  <main>
+  <main id="conteudo">
     <Hero />
-    <About />
-    <Gallery />
-    <Experience />
-    <Drinks />
-    <Pool />
-    <Outdoor />
-    <BeerFestival />
-    <Contact />
+    <Visit />
+    <Services />
+    <House />
+    <Closing />
   </main>
   <Footer />
-  <ImageLightbox />
 </Layout>

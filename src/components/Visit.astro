@@ -1,0 +1,71 @@
+---
+import { Image } from 'astro:assets';
+import cutting from '../assets/images/image (5).jpeg';
+import { address, hours, mapsUrl, whatsappUrl } from '../data/site';
+---
+
+<section id="localizacao" class="on-light bg-paper py-20 text-main sm:py-24 lg:py-28">
+  <div class="wrap grid gap-10 lg:grid-cols-2 lg:items-start lg:gap-16">
+    <div>
+      <h2 class="font-display text-[clamp(2.2rem,5.5vw,4rem)] leading-[1.05] tracking-[-0.03em]">
+        Localização
+      </h2>
+
+      <div class="panel-dark mt-8 bg-main p-6 text-paper sm:p-8">
+        <div class="grid gap-8 sm:grid-cols-2">
+          <div>
+            <p class="text-sm text-muted">Horário</p>
+            <ul class="mt-3 space-y-1.5 text-base" data-assumed>
+              {
+                hours.map((item) => (
+                  <li class="flex justify-between gap-4 border-b border-line pb-1.5">
+                    <span>{item.days}</span>
+                    <span class="tabular-nums">{item.time}</span>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+
+          <div>
+            <p class="text-sm text-muted">Endereço</p>
+            <p class="mt-3 text-base leading-relaxed">
+              {address.street}<br />
+              {address.between}<br />
+              {address.city}<br />
+              CEP {address.zip}
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8 flex flex-col gap-3 border-t border-line pt-6 sm:flex-row">
+          <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn sm:flex-1"
+          >
+            WhatsApp
+          </a>
+          <a
+            href={mapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--ghost sm:flex-1"
+          >
+            Como chegar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <Image
+      src={cutting}
+      alt="Daniel Freitas cortando um cliente na cadeira, com a parede de placas vintage ao fundo"
+      width={1000}
+      height={1250}
+      quality={85}
+      class="aspect-[4/5] w-full object-cover"
+    />
+  </div>
+</section>

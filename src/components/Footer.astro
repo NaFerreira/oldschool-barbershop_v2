@@ -1,51 +1,37 @@
 ---
-import { Image } from 'astro:assets';
-import logo from '../assets/images/oldschool_logo.jpeg';
 import { instagramHandle, instagramUrl, mapsUrl } from '../data/site';
 
 const year = new Date().getFullYear();
+
+const links = [
+  { href: '#inicio', label: 'Início' },
+  { href: '#localizacao', label: 'Localização' },
+  { href: '#corte', label: 'O corte' },
+  { href: '#casa', label: 'A casa' },
+  { href: '#beer-festival', label: 'Beer Festival' },
+];
 ---
 
-<footer class="border-t-2 border-signal bg-ink py-12 sm:py-16">
-  <div class="mx-auto max-w-7xl px-6">
-    <div class="flex flex-col gap-10 sm:flex-row sm:flex-wrap sm:items-start sm:justify-between">
-      <div class="flex items-center gap-4">
-        <Image
-          src={logo}
-          alt="Logotipo da OldSchool Barbershop"
-          width={64}
-          height={64}
-          class="rounded-full"
-        />
-        <div>
-          <p class="display text-2xl">OldSchool<br /><span class="text-signal">Barber Shop</span></p>
-          <p class="mt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-paper/40">
-            By Daniel Freitas
-          </p>
-        </div>
-      </div>
+<footer class="bg-main pb-8">
+  <div class="wrap">
+    <div
+      class="flex flex-col gap-5 border-t border-line pt-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between"
+    >
+      <p>© {year} OldSchool Barbershop · Barretos — SP</p>
 
-      <nav
-        class="flex flex-col gap-3 font-mono text-[11px] uppercase tracking-[0.2em] text-paper/60 sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-2"
-        aria-label="Links do rodapé"
-      >
-        <a href="#sobre" class="transition-colors hover:text-signal">Sobre</a>
-        <a href="#galeria" class="transition-colors hover:text-signal">Galeria</a>
-        <a href="#drinks" class="transition-colors hover:text-signal">Drinks</a>
-        <a href="#bilhar" class="transition-colors hover:text-signal">Bilhar</a>
-        <a href="#externa" class="transition-colors hover:text-signal">Externa</a>
-        <a href="#beer-festival" class="transition-colors hover:text-signal">Beer Festival</a>
-        <a href="#contato" class="transition-colors hover:text-signal">Contato</a>
-      </nav>
-
-      <div
-        class="flex flex-col gap-3 font-mono text-[11px] uppercase tracking-[0.2em] text-paper/60 sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-2"
-      >
+      <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Links do rodapé">
+        {
+          links.map((link) => (
+            <a href={link.href} class="transition-colors hover:text-paper">
+              {link.label}
+            </a>
+          ))
+        }
         <a
           href={instagramUrl}
           target="_blank"
           rel="noopener noreferrer"
-          class="transition-colors hover:text-signal"
+          class="transition-colors hover:text-paper"
         >
           {instagramHandle}
         </a>
@@ -53,19 +39,23 @@ const year = new Date().getFullYear();
           href={mapsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          class="transition-colors hover:text-signal"
+          class="transition-colors hover:text-paper"
         >
-          Ver no mapa
+          Mapa
         </a>
-      </div>
+      </nav>
+
+      <p>Desenvolvido por Natan Ferreira</p>
     </div>
 
-    <div
-      class="mt-12 flex flex-col gap-2 border-t border-white/10 pt-6 font-mono text-[10px] uppercase tracking-[0.2em] text-paper/30 sm:flex-row sm:justify-between"
-    >
-      <p>© {year} OldSchool Barbershop · Barretos — SP</p>
-      <p>Desenvolvido por Natan Ferreira</p>
-      <p>Rock · Navalha · Cerveja</p>
+    <div class="mt-12 overflow-x-clip">
+      <p
+        class="whitespace-nowrap bg-linear-to-r from-paper to-accent bg-clip-text font-display leading-[0.85] tracking-[-0.045em] text-transparent"
+        style="font-size: clamp(1.35rem, 8.2vw, 7.8rem);"
+      >
+        OldSchool Barbershop
+      </p>
     </div>
+    <p class="mt-3 text-sm text-muted">Rock · Navalha · Cerveja</p>
   </div>
 </footer>

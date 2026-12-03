@@ -1,0 +1,292 @@
+{
+ "url": "http://localhost:4322/oldschool-barbershop/",
+ "views": {
+  "desktop": {
+   "width": 1440,
+   "height": 900,
+   "navH": 80,
+   "scrollHeight": 5795,
+   "screens": 6.44,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "inicio",
+     "cls": "flex min-h-[calc(100svh-5rem)] items-center bg-main py-10 te",
+     "top": 80,
+     "h": 820,
+     "hScreens": 0.91,
+     "offGrid": 820,
+     "tiles": [
+      {
+       "file": "desktop-sec-01-a.jpg",
+       "scrollY": 80
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "visit",
+     "cls": "on-light bg-paper py-20 text-main sm:py-24 lg:py-28",
+     "top": 900,
+     "h": 904,
+     "hScreens": 1,
+     "offGrid": 4,
+     "tiles": [
+      {
+       "file": "desktop-sec-02-a.jpg",
+       "scrollY": 900
+      },
+      {
+       "file": "desktop-sec-02-b.jpg",
+       "scrollY": 904
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "corte",
+     "cls": "bg-main py-20 text-paper sm:py-24 lg:py-28",
+     "top": 1804,
+     "h": 1057,
+     "hScreens": 1.17,
+     "offGrid": 157,
+     "tiles": [
+      {
+       "file": "desktop-sec-03-a.jpg",
+       "scrollY": 1804
+      },
+      {
+       "file": "desktop-sec-03-b.jpg",
+       "scrollY": 1961
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "casa",
+     "cls": "on-light bg-paper py-20 text-main sm:py-24 lg:py-28",
+     "top": 2861,
+     "h": 1306,
+     "hScreens": 1.45,
+     "offGrid": 406,
+     "tiles": [
+      {
+       "file": "desktop-sec-04-a.jpg",
+       "scrollY": 2861
+      },
+      {
+       "file": "desktop-sec-04-b.jpg",
+       "scrollY": 3267
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "beer-festival",
+     "cls": "bg-surface py-20 text-paper sm:py-24 lg:py-28",
+     "top": 4168,
+     "h": 850,
+     "hScreens": 0.94,
+     "offGrid": 850,
+     "tiles": [
+      {
+       "file": "desktop-sec-05-a.jpg",
+       "scrollY": 4168
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "agendar",
+     "cls": "bg-main py-20 sm:py-24 lg:py-28",
+     "top": 5017,
+     "h": 521,
+     "hScreens": 0.58,
+     "offGrid": 521,
+     "tiles": [
+      {
+       "file": "desktop-sec-06-a.jpg",
+       "scrollY": 4895,
+       "cutTop": 122,
+       "height": 521
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "footer",
+     "id": "",
+     "cls": "bg-main pb-8",
+     "top": 5538,
+     "h": 257,
+     "hScreens": 0.29,
+     "offGrid": 257,
+     "tiles": [
+      {
+       "file": "desktop-sec-07-a.jpg",
+       "scrollY": 4895,
+       "cutTop": 643,
+       "height": 257
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  },
+  "mobile": {
+   "width": 390,
+   "height": 844,
+   "navH": 80,
+   "scrollHeight": 7501,
+   "screens": 8.89,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "inicio",
+     "cls": "flex min-h-[calc(100svh-5rem)] items-center bg-main py-10 te",
+     "top": 80,
+     "h": 916,
+     "hScreens": 1.09,
+     "offGrid": 72,
+     "tiles": [
+      {
+       "file": "mobile-sec-01-a.jpg",
+       "scrollY": 80
+      },
+      {
+       "file": "mobile-sec-01-b.jpg",
+       "scrollY": 152
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "visit",
+     "cls": "on-light bg-paper py-20 text-main sm:py-24 lg:py-28",
+     "top": 996,
+     "h": 1209,
+     "hScreens": 1.43,
+     "offGrid": 365,
+     "tiles": [
+      {
+       "file": "mobile-sec-02-a.jpg",
+       "scrollY": 996
+      },
+      {
+       "file": "mobile-sec-02-b.jpg",
+       "scrollY": 1361
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "corte",
+     "cls": "bg-main py-20 text-paper sm:py-24 lg:py-28",
+     "top": 2205,
+     "h": 1426,
+     "hScreens": 1.69,
+     "offGrid": 582,
+     "tiles": [
+      {
+       "file": "mobile-sec-03-a.jpg",
+       "scrollY": 2205
+      },
+      {
+       "file": "mobile-sec-03-b.jpg",
+       "scrollY": 2787
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "casa",
+     "cls": "on-light bg-paper py-20 text-main sm:py-24 lg:py-28",
+     "top": 3631,
+     "h": 1562,
+     "hScreens": 1.85,
+     "offGrid": 718,
+     "tiles": [
+      {
+       "file": "mobile-sec-04-a.jpg",
+       "scrollY": 3631
+      },
+      {
+       "file": "mobile-sec-04-b.jpg",
+       "scrollY": 4349
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "beer-festival",
+     "cls": "bg-surface py-20 text-paper sm:py-24 lg:py-28",
+     "top": 5193,
+     "h": 1137,
+     "hScreens": 1.35,
+     "offGrid": 293,
+     "tiles": [
+      {
+       "file": "mobile-sec-05-a.jpg",
+       "scrollY": 5193
+      },
+      {
+       "file": "mobile-sec-05-b.jpg",
+       "scrollY": 5486
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "agendar",
+     "cls": "bg-main py-20 sm:py-24 lg:py-28",
+     "top": 6331,
+     "h": 879,
+     "hScreens": 1.04,
+     "offGrid": 35,
+     "tiles": [
+      {
+       "file": "mobile-sec-06-a.jpg",
+       "scrollY": 6331
+      },
+      {
+       "file": "mobile-sec-06-b.jpg",
+       "scrollY": 6366
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "footer",
+     "id": "",
+     "cls": "bg-main pb-8",
+     "top": 7209,
+     "h": 292,
+     "hScreens": 0.35,
+     "offGrid": 292,
+     "tiles": [
+      {
+       "file": "mobile-sec-07-a.jpg",
+       "scrollY": 6657,
+       "cutTop": 552,
+       "height": 292
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  }
+ },
+ "at": "2026-12-03T02:03:50.687Z"
+}

@@ -23,3 +23,6 @@ AGENTS.md
 
 # jetbrains setting folder
 .idea/
+
+# skill history
+.taste-skill/

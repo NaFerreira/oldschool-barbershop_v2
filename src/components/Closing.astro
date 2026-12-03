@@ -1,0 +1,158 @@
+---
+import beerFestLogo from '../assets/images/beer_fest_logo_transparent.webp';
+import beerFestVideo from '../assets/video/beer_festival.mp4';
+import {
+  address,
+  beerFestivalStory,
+  hours,
+  instagramHandle,
+  instagramUrl,
+  mapsUrl,
+  whatsappFestivalUrl,
+  whatsappUrl,
+} from '../data/site';
+---
+
+<section id="beer-festival" class="bg-surface py-20 text-paper sm:py-24 lg:py-28">
+  <div class="wrap grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
+    <div>
+      <p class="text-sm font-medium text-paper/70">A festa da casa</p>
+
+      <h2 class="mt-4 font-display text-[clamp(2.75rem,7vw,5.5rem)] leading-[1.02] tracking-[-0.03em]">
+        Beer Festival
+      </h2>
+
+      <p class="mt-6 max-w-lg text-lg leading-relaxed text-paper/80">{beerFestivalStory}</p>
+
+      <a
+        href={whatsappFestivalUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn mt-8"
+      >
+        Perguntar sobre o festival
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          class="h-4 w-4"
+          aria-hidden="true"
+        >
+          <path d="M5 12h14M13 6l6 6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+
+    <div class="mx-auto w-full max-w-[22rem]">
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        width="720"
+        height="1280"
+        poster={beerFestLogo.src}
+        aria-label="Vídeo do Beer Festival da OldSchool Barbershop"
+        class="aspect-[9/16] w-full bg-main object-contain"
+      >
+        <source src={beerFestVideo} type="video/mp4" />
+        Seu navegador não reproduz o vídeo.
+        <a href={beerFestVideo}>Baixar o vídeo do Beer Festival</a>.
+      </video>
+    </div>
+  </div>
+</section>
+
+<section id="agendar" class="bg-main py-20 sm:py-24 lg:py-28">
+  <div class="wrap">
+    <div class="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
+      <div>
+        <h3 class="font-display text-[clamp(2.1rem,5vw,3.75rem)] leading-[1.04] tracking-[-0.03em]">
+          Bora marcar um horário?
+        </h3>
+        <p class="mt-4 text-lg leading-relaxed text-muted">
+          Corte, barba e cerveja gelada. O resto a gente combina.
+        </p>
+      </div>
+      <a
+        href={whatsappUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn lg:justify-self-end"
+      >
+        Agendar corte
+      </a>
+    </div>
+
+    <div class="mt-12 grid gap-8 border-t border-line pt-8 text-base sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <p class="text-sm text-muted">Endereço</p>
+        <a
+          href={mapsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-2 block leading-relaxed"
+        >
+          {address.street}<br />
+          {address.city}<br />
+          CEP {address.zip}
+        </a>
+      </div>
+
+      <div>
+        <p class="text-sm text-muted">Horário</p>
+        <ul class="mt-2 space-y-1" data-assumed>
+          {
+            hours.map((item) => (
+              <li class="flex justify-between gap-4">
+                <span>{item.days}</span>
+                <span class="tabular-nums text-muted">{item.time}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <p class="text-sm text-muted">Contato</p>
+        <p class="mt-2 leading-relaxed">
+          <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link">WhatsApp</a
+          >
+        </p>
+      </div>
+
+      <div>
+        <p class="text-sm text-muted">Instagram</p>
+        <a
+          href={instagramUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link mt-2 inline-block"
+        >
+          {instagramHandle}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const video = document.querySelector<HTMLVideoElement>('#beer-festival video');
+
+  if (video && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) video.pause();
+        }
+      },
+      { threshold: 0.1 },
+    );
+
+    observer.observe(video);
+  }
+</script>

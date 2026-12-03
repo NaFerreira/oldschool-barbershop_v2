@@ -1,79 +1,62 @@
 ---
 import { Image } from 'astro:assets';
-import heroBanner from '../assets/images/oldschool_hero_banner.jpeg';
-import { whatsappDisplay, whatsappUrl } from '../data/site';
+import portrait from '../assets/images/image (4).jpeg';
+import { whatsappUrl } from '../data/site';
 ---
 
 <section
   id="inicio"
-  class="relative isolate overflow-hidden bg-ink pb-20 pt-28 sm:pt-32 lg:pb-32 lg:pt-40"
+  class="flex min-h-[calc(100svh-5rem)] items-center bg-main py-10 text-paper sm:py-12"
 >
-  <div class="sound-lines pointer-events-none absolute inset-0 -z-10" aria-hidden="true"></div>
-  <div class="grain -z-10" aria-hidden="true"></div>
-
-  <div class="mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-[1.05fr_0.95fr]">
+  <div class="wrap grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
     <div>
-      <p class="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.35em] text-signal">
-        <span class="h-px w-8 bg-signal" aria-hidden="true"></span>
-        Barretos · São Paulo
+      <p class="flex items-center gap-3 text-sm font-medium text-muted" data-enter>
+        <span class="h-px w-8 bg-accent" aria-hidden="true"></span>
+        Barretos — São Paulo
       </p>
 
-      <h1 class="display mt-7 text-[clamp(2.75rem,11vw,8rem)]">
-        Old School<br /><span class="text-signal">Barber Shop</span>
+      <h1
+        class="mt-5 font-display text-[clamp(2.9rem,8vw,6.5rem)] leading-[0.98] tracking-[-0.04em]"
+        data-enter="2"
+      >
+        OldSchool<br /><span class="text-accent">Barbershop</span>
       </h1>
 
-      <p class="mt-8 max-w-xl text-base leading-relaxed text-paper/70 sm:text-lg">
-        Navalha afiada, rock and roll e cerveja gelada. Um corte com a alma old school, do jeito
-        que o Daniel sabe fazer.
+      <p class="mt-6 max-w-lg text-lg leading-relaxed text-muted" data-enter="3">
+        Barbearia old school em Barretos. Corte, barba, cerveja gelada, bilhar e fliperama. Agende
+        pelo WhatsApp.
       </p>
 
-      <div class="mt-10 flex flex-wrap items-center gap-4">
-        <a
-          href={whatsappUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="group inline-flex items-center gap-3 border border-signal bg-signal px-7 py-4 font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-ink transition-colors hover:bg-transparent hover:text-signal"
-        >
-          Agende seu horário
+      <div class="mt-8" data-enter="4">
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="btn">
+          Agendar corte
           <svg
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
             stroke-width="2"
-            class="h-4 w-4 transition-transform group-hover:translate-x-1"
+            class="h-4 w-4"
             aria-hidden="true"
           >
             <path d="M5 12h14M13 6l6 6-6 6"></path>
           </svg>
         </a>
-        <a
-          href="#sobre"
-          class="inline-flex items-center border border-white/15 px-7 py-4 font-mono text-[11px] uppercase tracking-[0.2em] text-paper/80 transition-colors hover:border-paper hover:text-paper"
-        >
-          Conheça o Daniel
-        </a>
       </div>
 
-      <p class="mt-10 font-mono text-[11px] uppercase tracking-[0.25em] text-paper/40">
-        By Daniel Freitas · {whatsappDisplay}
+      <p class="mt-6 text-base text-paper" data-enter="4">
+        Navalha, vinil e cerveja no mesmo endereço.
       </p>
     </div>
 
-    <div class="relative mx-auto w-full max-w-xl lg:max-w-none">
-      <div class="absolute -inset-3 border border-signal/30" aria-hidden="true"></div>
+    <div data-enter="2">
       <Image
-        src={heroBanner}
-        alt="Banner da OldSchool Barbershop com o logotipo, navalhas e o nome By Daniel Freitas"
-        width={1400}
-        quality={80}
-        class="relative w-full border border-white/10 object-cover shadow-2xl shadow-black/60"
+        src={portrait}
+        alt="Daniel Freitas, barbeiro da OldSchool, com tesoura e navalha diante de fundo escuro"
+        width={1000}
+        height={1500}
+        quality={85}
+        class="aspect-[4/5] w-full object-cover"
       />
-      <div
-        class="absolute -bottom-4 -right-4 hidden bg-ink px-4 py-3 font-mono text-[10px] uppercase tracking-[0.25em] text-signal sm:block"
-        aria-hidden="true"
-      >
-        Rock · Navalha · Cerveja
-      </div>
     </div>
   </div>
 </section>
